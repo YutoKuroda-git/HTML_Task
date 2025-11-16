@@ -1,0 +1,370 @@
+
+body {
+  width: 100%;
+    color: #333;
+    font-family: "游ゴシック", YuGothic, "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, "ＭＳ Ｐゴシック", "MS PGothic", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+*, *:before, *:after {
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box
+}
+
+/* ヘッダー */
+.header-container {
+  position: relative;
+  width: 100%;
+  background-color: white;
+  height: 70px;
+}
+
+@media screen and (max-width: 1080px) {
+  .header-container {
+  position: fixed;
+  z-index: 1;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .header-container {
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+}
+
+@media screen and (max-width: 414px) {
+  .header-container {
+    height: 48px;
+  }
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 100%;
+  margin: 6px 36px 0;
+}
+
+@media screen and (max-width: 1080px) {
+  .header-content {
+  margin: 6px 36px 6px;
+  padding: 20px 0;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .header-content {
+    max-width: 100%;
+    margin: 0 16px;
+    padding: 8px 0;
+  }
+}
+
+@media screen and (max-width: 414px) {
+  .header-content {
+    margin: 0 16px;
+    position: absolute;
+    top: 4px;
+  }
+}
+
+.potepan1 {
+  display: flex;
+  align-items: center;
+  height: 20px;
+  transition: opacity 0.2s;
+}
+
+@media screen and (max-width: 767px) {
+  .potepan1 {
+    height: 16px;
+  }
+}
+
+.potepan1:hover {
+  opacity: 0.7;
+}
+
+.burger {
+  display: none;
+}
+
+.burger div {
+  width: 24px;
+  height: 2px;
+  background-color: rgb(145, 145, 145);
+  margin: 6px;
+}
+
+@media only screen and (max-width: 1080px) {
+  .burger {
+    display: block;
+    position: absolute;
+    top: 23px;
+    right: 36px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .burger {
+    position: absolute;
+    top: 20px;
+    right: 11px;
+  }
+}
+
+@media screen and (max-width: 414px) {
+  .burger {
+    margin: 0 16px;
+    position: absolute;
+    top: 9px;
+  }
+  .burger div {
+    width: 18px;
+    height: 2px;
+    margin: 4px;
+  }
+}
+
+.header-menu {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  font-family: "Lato", sans-serif;
+  font-size: 12px;
+  line-height: 14.4px;
+  list-style:none;
+  gap: 45px;
+}
+
+.header-menu  span {
+  display: block;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.header-menu a {
+  color: black; 
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.header-menu a:hover {
+  opacity: 0.7;
+}
+
+.header-menu .btn {
+  display: flex;
+  align-items: center;
+  background-color: #F79214;
+  color: white; 
+  border-radius: 38px; 
+  height: 40px;
+  padding: 0 20px;  
+  font-weight: 700;
+  transition: opacity 0.2s;
+}
+
+.header-menu .button:hover {
+  opacity: 0.7;
+}
+
+@media only screen and (max-width: 1080px) {
+
+  .header-menu li a {
+    display: none;
+  }
+  .header-menu .btn {
+    display: none;
+  }
+}
+
+/* メイン */
+.main-container {
+  /* border: 1px solid green; */
+  position: relative;
+  height: 739px;
+  overflow-x: hidden;
+}
+
+@media only screen and (max-width: 1080px) {
+.main-container {
+    top: 76px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .main-container {
+  top: 70px;
+  height: fit-content;
+  }
+}
+
+@media screen and (max-width: 414px) {
+  .main-container {
+  top: 48px;
+  height: fit-content;
+  }
+}
+
+.main-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5%;
+  background: linear-gradient(to bottom,rgba(0, 0, 0, 0.03),white);
+  z-index: -2;
+}
+
+/* ファーストビュー */
+.firstview-container {
+/* border: 1px solid red; */
+  max-width: 1040px;
+  padding-top: 219px;
+  position: relative;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media screen and (max-width: 1080px) {
+  .firstview-container {
+  max-width: none;
+  padding-left: 36px;
+  padding-right: 36px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .firstview-container {
+    max-width: none;
+    padding: 0px 16px 20px;
+  }
+}
+
+.firstview-content {
+  position: relative;
+  width: fit-content;
+}
+
+.firstview-heading {
+  color: #333;
+  font-family: "Lato", sans-serif;
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 63px;
+  margin-bottom: 16px;
+}
+
+@media screen and (max-width: 767px) {
+  .firstview-heading {
+  font-size: 22px;
+  line-height: 36px;
+  position: relative;
+  width: fit-content;
+  }
+}
+
+.firstview-btn a {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  text-decoration: none;
+  background-color: #f79214; 
+  color: white; 
+  height: 64px;
+  border-radius: 38px; 
+  width: 481px;
+  border: none;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  transition: opacity 0.2s;
+}
+
+ .firstview-btn a:hover {
+  opacity: 0.7;
+ }
+
+ @media screen and (max-width: 767px) {
+  .firstview-btn a {
+    width: 100% !important;
+  }
+}
+
+ .firstview-content p {
+  font-size: 12px;
+  color: #333;
+  line-height: 16px;
+ }
+
+ /* メイン-画像 */
+@media only screen and (max-width: 767px) {
+  .fvimg {
+    display: none;
+  }
+}
+
+ .fvimg-lefttri {
+  top: -70px;
+  left: 0;
+  position: absolute;
+  z-index: -1;
+}
+
+.fvimg-righttri {
+  right: 0;
+  bottom: 70px;
+  position: absolute;
+  z-index: -1;
+}
+
+.fvimg-person {
+  width: 775px;
+  top: -70px;
+  right: 0;
+  position: absolute;
+  z-index: -1;
+}
+
+.fvimg-circle {
+  top: 84px;
+  left: -70px;
+  position: absolute;
+  z-index: -1;
+}
+
+.no1  {
+  position: absolute;
+  top: -105px;
+  right: -150px;
+}
+
+@media screen and (max-width: 767px) {
+.no1  {
+  height: 102px;
+  width: 102px;
+  top: -20px;
+  right: -110px;
+  }
+}
+
+.img-group {
+  display: none;
+}
+
+@media screen and (max-width: 767px) {
+  .main-container .img-group {
+  display: block;
+  margin-bottom: 7px;
+  width: 100%;
+}
+}
